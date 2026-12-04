@@ -12,7 +12,8 @@
     "test:watch": "vitest",
     "seed": "tsx scripts/generate-channels.ts",
     "check": "pnpm lint && pnpm typecheck && pnpm test",
-    "lighthouse": "lhci autorun --collect.startServerCommand=\"pnpm start\" --collect.startServerReadyPattern=Ready --collect.url=http://localhost:3000/"
+    "lighthouse": "lhci autorun --collect.startServerCommand=\"pnpm start\" --collect.startServerReadyPattern=Ready --collect.url=http://localhost:3000/",
+    "size": "size-limit"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.105.0",
@@ -26,6 +27,7 @@
   "devDependencies": {
     "@faker-js/faker": "^10.6.0",
     "@lhci/cli": "^0.16.1",
+    "@size-limit/file": "^14.3.0",
     "@tailwindcss/turbopack": "^4",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
@@ -36,11 +38,19 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "jsdom": "^31.0.1",
+    "size-limit": "^14.3.0",
     "tailwindcss": "^4",
     "tsx": "^4.23.15",
     "typescript": "^5",
     "vercel": "^67.0.0",
     "vitest": "^5.0.5"
   },
-  "packageManager": "pnpm@12.16.1"
+  "packageManager": "pnpm@12.16.1",
+  "size-limit": [
+    {
+      "name": "Client JS (all chunks)",
+      "path": ".next/static/chunks/**/*.js",
+      "limit": "220 kB"
+    }
+  ]
 }
