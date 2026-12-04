@@ -11,7 +11,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "seed": "tsx scripts/generate-channels.ts",
-    "check": "pnpm lint && pnpm typecheck && pnpm test"
+    "check": "pnpm lint && pnpm typecheck && pnpm test",
+    "lighthouse": "lhci autorun --collect.startServerCommand=\"pnpm start\" --collect.startServerReadyPattern=Ready --collect.url=http://localhost:3000/"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.105.0",
