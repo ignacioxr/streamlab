@@ -50,7 +50,7 @@
     {
       "name": "Client JS (all chunks)",
       "path": ".next/static/chunks/**/*.js",
-      "limit": "500 kB"
+      "limit": "220 kB"
     }
   ]
 }
