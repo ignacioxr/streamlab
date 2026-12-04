@@ -45,6 +45,7 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-nextjs-${{ hashFiles('pnpm-lock.yaml') }}-
       - run: pnpm build
+      - run: pnpm size
 
   lighthouse:
     needs: deploy-preview
