@@ -8,6 +8,9 @@
 !.yarn/releases
 !.yarn/versions
 
+# lighthouse ci
+/.lighthouseci
+
 /coverage
 
 /.next/
